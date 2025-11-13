@@ -1,0 +1,227 @@
+/* 기본 설정 및 폰트 */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Noto Sans KR', sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #fff;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* 헤더 및 내비게이션 */
+.header {
+    padding: 20px 0;
+    text-align: center;
+    border-bottom: 1px solid #eee;
+}
+
+.header h1 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #000;
+}
+
+/* 섹션 공통 스타일 */
+.section {
+    padding: 80px 0; /* 여백을 활용한 미니멀 디자인 */
+    text-align: center;
+}
+
+.light-gray-bg {
+    background-color: #F7F7F7;
+}
+
+.white-bg {
+    background-color: #FFFFFF;
+}
+
+.section h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: #000;
+}
+
+.section h3 {
+    font-size: 1.8rem;
+    font-weight: 500;
+    margin-bottom: 15px;
+    color: #000;
+}
+
+.section p {
+    font-size: 1rem;
+    color: #555;
+    max-width: 700px;
+    margin: 0 auto 20px auto;
+}
+
+/* Hero Section */
+.hero-section {
+    padding: 100px 0;
+    text-align: center;
+}
+
+.hero-section h2 {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: #000;
+}
+
+.hero-section p {
+    font-size: 1.2rem;
+    color: #666;
+}
+
+/* 프로그램 카드 섹션 */
+.program-cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.card {
+    flex: 1;
+    background-color: #fff;
+    padding: 30px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    transition: transform 0.3s;
+    max-width: 300px;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.card h4 {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+    font-weight: 700;
+    color: #000;
+}
+
+/* 회사 연혁 (History) 섹션 */
+.history-section {
+    background: url('https://via.placeholder.com/1920x400/333333/FFFFFF?text=Office+Background') no-repeat center center/cover; /* 배경 이미지 placeholder */
+    color: #fff;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+}
+
+.history-section h3 {
+    color: #fff;
+    margin-bottom: 40px;
+}
+
+.timeline {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: left;
+    padding-left: 50px;
+    border-left: 2px solid #fff;
+}
+
+.timeline-item {
+    padding: 10px 0 30px 20px;
+    position: relative;
+}
+
+.timeline-item::before {
+    content: '';
+    position: absolute;
+    left: -10px;
+    top: 15px;
+    width: 20px;
+    height: 20px;
+    background: #fff;
+    border-radius: 50%;
+    border: 3px solid #000;
+}
+
+.timeline-item .year {
+    display: block;
+    font-weight: 700;
+    font-size: 1.1rem;
+    margin-bottom: 5px;
+}
+
+/* CTA 섹션 */
+.cta-section {
+    padding: 100px 0;
+}
+
+.cta-button {
+    display: inline-block;
+    background-color: #000;
+    color: #fff;
+    padding: 15px 40px;
+    text-decoration: none;
+    font-weight: 700;
+    border-radius: 5px;
+    margin-top: 20px;
+    transition: background-color 0.3s;
+}
+
+.cta-button:hover {
+    background-color: #333;
+}
+
+/* 푸터 */
+.footer {
+    background-color: #1a1a1a;
+    color: #aaa;
+    padding: 40px 0;
+    font-size: 0.9rem;
+}
+
+.footer p {
+    margin-bottom: 10px;
+    color: #aaa;
+}
+
+.footer .social-links a {
+    color: #aaa;
+    margin: 0 10px;
+    font-size: 1.2rem;
+    text-decoration: none;
+}
+
+.footer .copyright {
+    margin-top: 20px;
+    font-size: 0.8rem;
+}
+
+/* 반응형 디자인 (모바일) */
+@media (max-width: 768px) {
+    .section {
+        padding: 50px 0;
+    }
+    
+    .hero-section h2 {
+        font-size: 2rem;
+    }
+
+    .program-cards {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 100%;
+        max-width: none;
+    }
+}
